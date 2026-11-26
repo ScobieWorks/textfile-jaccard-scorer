@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "textfile-jaccard-scorer"
+version = "0.1.0"
+description = "A lightweight CLI that computes the Jaccard similarity of word sets from two text files, with optional case\u2011sensitivity, stop\u2011word removal, minimum token length, and JSON reporting."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+
+[project.scripts]
+"textfile-jaccard-scorer" = "textfile_jaccard_scorer:main"
+
+[project.urls]
+Repository = "https://github.com/ScobieWorks/textfile-jaccard-scorer"
+
+[tool.setuptools]
+py-modules = ["textfile_jaccard_scorer"]
